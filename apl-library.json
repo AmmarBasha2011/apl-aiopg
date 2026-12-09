@@ -3,7 +3,7 @@
  "package": "aiopg",
  "version": "1.0.0",
  "title": "مكتبة aiopg للغة APL",
- "description": "مكتبة aiopg للغة APL. كلمات عربية للغة APL تلف حزمة aiopg.",
+ "description": "تكامل PostgreSQL مع asyncio بأسماء عربية: إنشاء تجمع الاتصالات وإغلاقه والاستحواذ عليه.",
  "entry": "aiopg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
